@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css" />
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script> 
+    <link rel="stylesheet" href="style.css">
+    <title>Receipt Generator</title>
+</head>
+<body>
+<header>
+    <h2>Skewer</h2>
+    <nav>
+        <a href="index.html">
+            SKU Generator
+        </a>
+        <a href="receipt.html">
+            Receipt Generator
+        </a>
+    </nav>
+</header>
+<main>
+    <div class="cafe">
+        <div class="cafe-header">
+            <div class="emoji">
+                ☕️
+            </div>
+            <h1>
+                OBMC Entrep Fair
+            </h1>
+            <p>
+                Coffee Shop
+            </p>
+        </div>
+        <div class="content">
+    <h3>
+        ----- Menu ----- 
+    </h3>
+    <label class="menu-item">
+        <input type="checkbox" id="americano">
+        <span>Americano ----------------- ₱99.00</span>
+    </label>
+    <label class="menu-item">
+        <input type="checkbox" id="spanish_latte">
+        <span>Spanish Latte ------------- ₱129.00</span>
+    </label>
+    <label class="menu-item">
+        <input type="checkbox" id="cold_brew">
+        <span>Cold Brew Malt ----------- ₱189.00</span>
+    </label>
+    <label class="menu-item">
+        <input type="checkbox" id="affogato">
+        <span>Affogato --------------------- ₱159.00</span>
+    </label>
+    <label class="menu-item">
+        <input type="checkbox" id="caramel_mac">
+        <span>Caramel Macchiato -------- ₱129.00</span>
+    </label>
+    <input
+        type="button"
+        py-click="order"
+        value="Create Order"
+    >
+    <div class="receipt">
+        <h3>
+            ----- Receipt -----
+        </h3>
+        <p>
+            Subtotal:
+            <span id="subtotal">₱0</span>
+        </p>
+        <p>
+            VAT:
+            <span id="vat">₱0</span>
+        </p>
+        <p>
+            <b>
+                Total:
+                <span id="total">₱0</span>
+            </b>
+        </p>
+
+    </div>
+
+</div>
+</main>
+<footer>
+    ☕️ Coffee Shop
+</footer>
+<py-script src="main.py"></py-script>
+</body>
+</html>

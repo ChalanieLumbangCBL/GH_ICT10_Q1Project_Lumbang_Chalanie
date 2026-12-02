@@ -1,0 +1,174 @@
+body {
+    margin: 0;
+    background-color: #f1e2ce;
+    color: maroon;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+}
+
+
+header {
+    background-color: #641f2b;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+header h2 {
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #e5c49d;
+}
+
+main {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 0;
+}
+
+
+.cafe {
+    width: 450px;
+    background-color: #fffaf2;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px #bca58c;
+    overflow: hidden;
+    margin: auto;
+}
+
+.cafe-header {
+    text-align: center;
+    background-color: #7a2637;
+    color: white;
+    padding: 25px;
+}
+
+.emoji {
+    font-size: 35px;
+}
+
+.cafe-header h1 {
+    margin: 8px 0;
+}
+
+.cafe-header p {
+    margin: 0;
+}
+
+.content {
+    padding: 25px;
+    text-align: center;
+}
+
+.content label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    text-align: center;
+}
+
+select,
+input[type="text"],
+input[type="number"] {
+    width: 90%;
+    padding: 10px;
+    border: 1px solid #c9a77d;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+}
+
+input[type="button"] {
+    width: 90%;
+    padding: 11px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 5px;
+    background-color: #7a2637;
+    color: white;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+input[type="button"]:hover {
+    background-color: #5f1c2a;
+}
+
+.result,
+.receipt {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #f4e8d7;
+    border-radius: 6px;
+    text-align: center;
+}
+
+#result {
+    font-size: 25px;
+    text-align: center;
+}
+
+.menu-item {
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+    width: 90%;
+    margin: 10px auto;
+    padding: 10px;
+    box-sizing: border-box;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: normal !important;
+    text-align: left;
+}
+
+.menu-item input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin: 0 10px 0 0;
+    accent-color: maroon;
+    cursor: pointer;
+}
+
+.menu-item span {
+    flex: 1;
+    text-align: center;
+}
+
+.menu-item:has(input:checked) {
+    background-color: #f4e8d7;
+}
+
+input[type="checkbox"] {
+    accent-color: maroon;
+}
+
+footer {
+    text-align: center;
+    background-color: #641f2b;
+    color: white;
+    padding: 15px;
+}

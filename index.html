@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css" />
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script> 
+    <link rel="stylesheet" href="style.css">
+    <title>Project</title>
+</head>
+<body>
+<header>
+    <h2>Skewer</h2>
+    <nav>
+        <a href="index.html">
+            SKU Generator
+        </a>
+        <a href="receipt.html">
+            Receipt Generator
+        </a>
+    </nav>
+</header>
+<main>
+    <div class="cafe">
+        <div class="cafe-header">
+            <div class="emoji">
+                ☕️
+            </div>
+            <h1>
+                SKU Generator
+            </h1>
+            <p>
+                Coffee Shop
+            </p>
+        </div>
+        <div class="content">
+            <label>
+                Product Category
+            </label>
+            <select id="category">
+                <option value="BEV">
+                    Beverages
+                </option>
+                <option value="PAS">
+                    Pastries
+                </option>
+                <option value="DES">
+                    Desserts
+                </option>
+            </select>
+            <label>
+                Product Name
+            </label>
+            <input
+                type="text"
+                id="product"
+                placeholder="Example: Iced Coffee"
+            >
+            <label>
+                Stock Quantity
+            </label>
+            <input
+                type="number"
+                id="quantity"
+                placeholder="Example: 50"
+            >
+            <input
+                type="button"
+                py-click="generate_sku"
+                value="Generate SKU"
+            >
+            <div class="result">
+                <h3>
+                    =================================
+                </h3>
+                <p id="result">
+                    Your generated SKU will appear here.
+                </p>
+            </div>
+        </div>
+    </div>
+</main>
+<footer>
+    ☕️ Coffee Shop
+</footer>
+<py-script src="main.py"></py-script>
+</body>
+</html>
